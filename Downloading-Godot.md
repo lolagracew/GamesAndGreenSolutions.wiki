@@ -6,7 +6,12 @@ and download the standard 64bit Godot engine, make sure you do not download the 
 after following the download instructions and successfully downloading, we will have to import our project file in order to start making our game 🙂
 1. Press the green 'code' button on the github page
 2. Download zip
-3. Unzip the file 
+3. Unzip the file
+
+**For additional helpful guides to help you get started, see here**
+Get started with godot - [Step by step — Godot Engine (stable) documentation in English](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html)
+
+Programming principles guide - [Learn How to Code: Basics of Programming I Cheatsheet | Codecademy](https://www.codecademy.com/learn/learn-how-to-code/modules/bop-i/cheatsheet) 
 
 
 
