@@ -1,7 +1,9 @@
 To download Godot, head to the official Godot website here:
-[Download for Windows - Godot Engine](https://godotengine.org/download/windows/)
+[Download for Windows - Godot Engine](https://godotengine.org/download/3.x/windows/)
 
-and download the standard 64bit Godot engine, make sure you do not download the version with additional C# support.
+**Please make sure you download Godot 3**
+
+and download the 64bit Godot Engine 3.5.2 standard edition, make sure you do not download the version with additional C# or .NET support.
 
 after following the download instructions and successfully downloading, we will have to import our project file in order to start making our game 🙂
 1. Press the green 'code' button on the github page
@@ -9,7 +11,6 @@ after following the download instructions and successfully downloading, we will 
 3. Unzip the file
 
 **For additional helpful guides to help you get started, see here**
-
 
 Get started with godot - [Step by step — Godot Engine (stable) documentation in English](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html)
 
