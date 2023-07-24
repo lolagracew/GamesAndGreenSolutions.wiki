@@ -14,7 +14,7 @@ after following the download instructions and successfully downloading, we will 
 
 **For additional helpful guides to help you get started, see here**
 
-Get started with godot - [Step by step — Godot Engine (stable) documentation in English](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html)
+Get started with godot - [Step by step — Godot Engine (stable) documentation in English](https://docs.godotengine.org/en/3.0/)
 
 Programming principles guide - [Learn How to Code: Basics of Programming I Cheatsheet | Codecademy](https://www.codecademy.com/learn/learn-how-to-code/modules/bop-i/cheatsheet) 
 
