@@ -6,9 +6,11 @@ To download Godot, head to the official Godot website here:
 and download the 64bit Godot Engine 3.5.2 standard edition, make sure you do not download the version with additional C# or .NET support.
 
 after following the download instructions and successfully downloading, we will have to import our project file in order to start making our game 🙂
-1. Press the green 'code' button on the github page
-2. Download zip
-3. Unzip the file
+1. Return to the github solution main page (If you can't locate it you can get back through [this](https://github.com/lolagracew/GamesAndGreenSolutions) link 😊)
+2. Press the green 'code' button on the github page
+3. Download zip
+4. Unzip the file
+5. Import the unzipped file in the Godot application
 
 **For additional helpful guides to help you get started, see here**
 
